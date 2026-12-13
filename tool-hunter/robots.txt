@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://tool-hunter.onrender.com/sitemap.xml

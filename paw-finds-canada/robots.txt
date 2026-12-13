@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://paw-finds-canada.onrender.com/sitemap.xml

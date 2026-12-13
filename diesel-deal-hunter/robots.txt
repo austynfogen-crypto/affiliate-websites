@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://diesel-deal-hunter.onrender.com/sitemap.xml

@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://home-upgrade-finds.onrender.com/sitemap.xml
